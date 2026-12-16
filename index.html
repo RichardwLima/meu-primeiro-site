@@ -7,7 +7,12 @@ body { font-family: Arial; text-align: center; background: #111; color: white; m
 h1 { color: #00ff88; font-size: 32px; }
 .card { background: #222; padding: 20px; margin: 15px auto; max-width: 500px; border-radius: 15px; }
 a { color: #00ff88; text-decoration: none; font-weight: bold; }
-.btn { display: block; background: #00ff88; color: black; padding: 15px; margin: 10px auto; max-width: 300px; border-radius: 10px; font-size: 18px; }
+.btn { display: flex; align-items: center; justify-content: center; gap: 10px; background: #00ff88; color: black; padding: 15px; margin: 10px auto; max-width: 320px; border-radius: 10px; font-size: 18px; }
+.btn-insta { display: flex; align-items: center; justify-content: center; gap: 10px; background: #E1306C; color: white; padding: 15px; margin: 10px auto; max-width: 320px; border-radius: 10px; font-size: 18px; }
+.btn-zap { display: flex; align-items: center; justify-content: center; gap: 10px; background: #25D366; color: white; padding: 15px; margin: 10px auto; max-width: 320px; border-radius: 10px; font-size: 18px; }
+.btn-time { display: block; background: #FFD700; color: black; padding: 15px; margin: 10px auto; max-width: 320px; border-radius: 10px; font-size: 18px; }
+.icone { width: 28px; height: 28px; }
+.foto-time { width: 200px; border-radius: 15px; margin: 10px auto; display: block; }
 .whatsapp { position: fixed; bottom: 20px; right: 20px; background: #25D366; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 32px; box-shadow: 0 4px 10px rgba(0,0,0,0.5); z-index: 1000; }
 </style>
 </head>
@@ -36,12 +41,21 @@ a { color: #00ff88; text-decoration: none; font-weight: bold; }
 
 <div class="card">
 <h2>🏈 Futebol Americano</h2>
+<img class="foto-time" src="time.jpg">
 <p>Faço parte do time de Futebol Americano de Taubaté!</p>
+<a class="btn-time" href="https://www.instagram.com/taubatefootball">Instagram do Taubaté Football</a>
 </div>
 
 <div class="card">
 <h2>📱 Contato</h2>
-<a class="btn" href="https://www.instagram.com/richard_w_lima">Meu Instagram</a>
+<a class="btn-insta" href="https://www.instagram.com/richard_w_lima">
+<img class="icone" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png">
+@richard_w_lima
+</a>
+<a class="btn-zap" href="https://wa.me/5512991971297?text=Oi%20Richard!%20Vi%20seu%20site!">
+<img class="icone" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+(12) 99197-1297
+</a>
 </div>
 
 <p>Feito por Richard Lima - 2026</p>
